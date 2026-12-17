@@ -3487,3 +3487,44 @@ body.lightbox-open {
 		bottom: 10px;
 	}
 }
+/* Логотип (раніше був h1) */
+#logo .logo-title {
+	background: #63361f;
+	color: #fffdfd;
+	border-radius: 6px;
+	font-family: 'Open Sans', sans-serif;
+	font-weight: 800;
+	padding: 0.25em 0.2em 0.25em 0.2em;
+	font-size: 2em;
+	letter-spacing: 0.05em;
+	display: inline-block;
+	vertical-align: middle;
+}
+#logo .logo-title a {
+	color: inherit;
+	text-decoration: none;
+	outline: 0;
+}
+
+/* H1 у контенті виглядає як колишній H2 */
+#banner h1 {
+	font-size: 2.5em;
+	margin: 0.1em 0 0.35em 0;
+	line-height: 1em;
+}
+.single-page-box h1 {
+	font-size: 1.7em;
+	margin: 0 0 0.3em 0;
+	line-height: 1em;
+}
+
+@media screen and (max-width: 736px) {
+	#logo .logo-title {
+		font-size: 2.75em;
+		padding: 0.2em 0.275em;
+	}
+	#banner h1 {
+		font-size: 2.2em;
+		margin: 0.75em 0 0.5em 0;
+	}
+}
